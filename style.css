@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#button {
+    margin: 20px 0;
+    background-color: chocolate;
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    border: 5px solid black;
+    font-size: xx-large;
+}
+
+#container {
+    width: 960px;
+    height: 960px;
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    flex: 1;
+}
+
+.cell {
+    flex: 1;
+    background: white;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+.hover {
+    background: black;
+}
